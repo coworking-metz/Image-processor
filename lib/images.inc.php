@@ -78,7 +78,6 @@ function outputImage($imageUrl, $options = [])
 
     cors();
     cacheHeaders();
-    cloudflareHit();
     // Appliquer les en-têtes de cache et envoyer l'image
     header('Content-Type: ' . $contentType);
     echo $c;
